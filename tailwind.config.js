@@ -9,7 +9,7 @@ module.exports = {
     },
     extend: {
       colors: {
-        primary:'#e11d48',
+        primary:'#db2777',
         dark:'#020617',
         secondary:'#64748b',
         lingkar:'#4b5563',
